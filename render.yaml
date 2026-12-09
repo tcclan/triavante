@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: triavante
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: APIFY_TOKEN
+        sync: false
